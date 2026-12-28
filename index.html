@@ -32,7 +32,7 @@
 <nav><span>YOROSIX</span><span><a href="./" class="cur">English</a><a href="ja/" class="">日本語</a></span></nav>
 <h1 id="yorosix-ai-machines-that-work-together">YOROSIX AI: Machines
 That Work Together</h1>
-<p><em>White paper · November 2026 · YOROSIX, Osaka, Japan · Patent
+<p><em>White paper · December 2026 · YOROSIX, Osaka, Japan · Patent
 pending</em></p>
 <p><strong>One machine is small. Machines that can rely on each other,
 and on people, can do together what none of them can do
@@ -149,10 +149,19 @@ nearest-robot and broadcast, with fewer messages. The simulation is
 kinematic: it has no physics, collisions or real sensors.</p>
 <p><strong>What needs real fleet records:</strong> a single fleet's
 measures become usable at about 200 logged requests per robot (below 30
-a number means little). Comparing sites, or showing that YOROSIX AI
-improves a real fleet over its own baseline, needs about 2,000 to 5,000
-logged requests per fleet. Gathering those records with partner fleets
-is the next stage.</p>
+a number means little). As a guide, stating one rate within ±5
+percentage points (95% confidence) needs about 385 logged requests.
+Comparing sites, or showing that YOROSIX AI improves a real fleet over
+its own baseline, comes once those records are in. Gathering those
+records with partner fleets is the next stage.</p>
+<p><strong>On real robots:</strong> YOROSIX AI has also run with two
+real robot arms. When the first arm reached a spot it could not get
+past, it asked YOROSIX AI who should take over, and the second arm took
+the task over. YOROSIX AI answered all 14 requests for a suggestion
+during the test (median 0.11 s, at most 0.42 s), and every step, from
+request to completion or failure, was kept as a record. Of three
+handovers, two were completed. This was a small test: it shows the loop
+works on real hardware, not a performance figure.</p>
 <h2 id="6-trust-you-can-measure">6. Trust you can measure</h2>
 <p><strong>A robot in a home, a classroom or a care setting can only be
 trusted if someone can check how it behaves when it is asked for help.
@@ -262,7 +271,7 @@ cooperation.</li>
 </ol>
 <h2 id="8-try-it">8. Try it</h2>
 <p>Any maker of robots, drones, robot arms or other AI-driven machines
-can try YOROSIX AI today, at no cost during the evaluation period.</p>
+can try YOROSIX AI today.</p>
 <ol type="1">
 <li><strong>Sign up with a work email</strong> at <a
 href="https://www.yorosix.com/ai/partners/signup">yorosix.com/ai/partners/signup</a>.
@@ -275,25 +284,29 @@ motor control or your fleet manager.</li>
 <li><strong>Read the relational trust report</strong> for your
 fleet.</li>
 </ol>
-<p>The evaluation key works for three months. A non-binding letter of
-intent (LOI) is the only thing we ask in return for going further: it
-states interest, commits no money, and gives you first access to
-YOROSIX's training data as it accumulates, plus a longer trial.</p>
+<p>The evaluation key works for three months. While our fundraising is
+open, we are inviting a small number of robotics companies to sign a
+non-binding letter of intent (LOI). Partners who sign now get priority
+access to the full version and a simulation of their own scene built
+first, only until the fundraising closes.</p>
 <h2 id="9-research-basis">9. Research basis</h2>
-<p>YOROSIX grows out of more than 15 years of research on cooperative
-behaviour and social networks, which we call Cooperative Social AI: the
-social decision layer that sits above a machine's physical control. More
-than ten manuscripts are under peer review at international journals,
-and several are available as preprints. They cover how help travels
-between people, how cooperation records become training data without
-exposing who did what, robot fleets that ask each other for help, and
-the ethics of machines that forecast or encourage human cooperation.</p>
+<p>YOROSIX grows out of research on cooperative behaviour and social
+networks, which we call Cooperative Social AI: the social decision layer
+that sits above a machine's physical control. Our work has been accepted
+for publication in AI and Ethics (Springer Nature), preprints are
+published, and several more papers are under review. They cover how help
+travels between people, how cooperation records become training data
+without exposing who did what, robot fleets that ask each other for
+help, and the ethics of machines that forecast or encourage human
+cooperation.</p>
 <h2 id="10-about-yorosix">10. About YOROSIX</h2>
 <p>YOROSIX is based in Osaka, Japan, and works worldwide. Its vision is
 a society in which people and AI-driven machines (robots, drones,
 vehicles, AI agents) solve problems together.</p>
-<p>Founder: Kazutaka Hayashi · Contact: <a
-href="mailto:kazutaka.hayashi@yorosix.com"><span>kazutaka.hayashi@yorosix.com</span></a></p>
+<p>Founder: Kazutaka Hayashi · YOROSIX AI: <a
+href="https://www.yorosix.com/ai/?lang=en">yorosix.com/ai</a> · Contact:
+<a
+href="https://www.yorosix.com/ai/contact">yorosix.com/ai/contact</a></p>
 <p>YOROSIX AI is patent pending. The demo in this repository uses a
 simplified rule and does not contain YOROSIX AI's methods.</p>
 

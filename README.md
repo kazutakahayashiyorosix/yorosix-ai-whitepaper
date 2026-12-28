@@ -22,6 +22,6 @@ The demo shows three kinds of single-function robots (a humanoid that opens door
 
 Try YOROSIX AI / 試用登録: https://www.yorosix.com/ai/partners/signup
 
-Contact / 連絡先: kazutaka.hayashi@yorosix.com
+Contact / お問い合わせ: https://www.yorosix.com/ai/contact
 
 © 2026 YOROSIX. All rights reserved.
