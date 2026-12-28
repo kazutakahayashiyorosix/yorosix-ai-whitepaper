@@ -1,6 +1,6 @@
 # YOROSIX AI: Machines That Work Together
 
-*White paper · December 2026 · YOROSIX, Osaka, Japan · Patent pending*
+*White paper · December 2026 · YOROSIX · Patent pending*
 
 **One machine is small. Machines that can rely on each other, and on people, can do together what none of them can do alone.**
 
@@ -119,7 +119,7 @@ YOROSIX grows out of research on cooperative behaviour and social networks, whic
 
 ## 10. About YOROSIX
 
-YOROSIX is based in Osaka, Japan, and works worldwide. Its vision is a society in which people and AI-driven machines (robots, drones, vehicles, AI agents) solve problems together.
+YOROSIX works worldwide from Japan. Its vision is a society in which people and AI-driven machines (robots, drones, vehicles, AI agents) solve problems together.
 
 Founder: Kazutaka Hayashi · YOROSIX AI: [yorosix.com/ai](https://www.yorosix.com/ai/?lang=en) · Contact: [yorosix.com/ai/contact](https://www.yorosix.com/ai/contact)
 
