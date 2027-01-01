@@ -111,7 +111,7 @@ Any maker of robots, drones, robot arms or other AI-driven machines can try YORO
 3. **Run it beside your own machines.** It does not touch motor control or your fleet manager.
 4. **Read the relational trust report** for your fleet.
 
-The evaluation key works for three months. While our fundraising is open, we are inviting a small number of robotics companies to sign a non-binding letter of intent (LOI). Partners who sign now get priority access to the full version and a simulation of their own scene built first, only until the fundraising closes.
+The evaluation key works for two weeks. Validation at your own site is done in a paid pilot: two months, US$50,000 (excluding tax). It includes a map of where, why and for how long work stops on your site, a simulation of your scene, a comparison with your current rule, and a YOROSIX Trust Report. [Apply for the paid pilot](https://www.yorosix.com/ai/contact?topic=pilot).
 
 ## 9. Research basis
 
